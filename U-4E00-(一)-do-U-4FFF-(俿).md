@@ -10,7 +10,7 @@
 *  [[U+9000 (退) do U+97FF (響)]]
 *  [[U+9800 (頀) do U+9FFC (鿼)]]
 
-|[blog](https://cutt.ly/NQpV9F)| | [[4E28]] |[[U+5000 (倀) to U+57FF (埿)]] |
+|[blog](https://cutt.ly/NQpV9F)| | [[4E28]] |[[U+5000 (倀) do U+57FF (埿)]] |
 |---|---|---|---| 
 |[[U+4E00]] ([[19968]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00101.jpg" width=50 align=center>	|[[一]]	|CJK UNIFIED IDEOGRAPH-4E00|  
 |[[U+4E01]] ([[19969]])|<img src="https://github.com/sinisa632/biblija/blob/bin/00102.jpg" width=50 align=center>	|[[丁]]	|CJK UNIFIED IDEOGRAPH-4E01|  
